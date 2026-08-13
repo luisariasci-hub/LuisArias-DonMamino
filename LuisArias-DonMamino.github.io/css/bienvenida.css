@@ -1,0 +1,19 @@
+#bienvenida {
+    grid-area: bienvenida;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 45px;
+    background: var(--color-claro);
+}
+#bienvenida img {
+    width: 100%;
+    max-height: 620px;
+    object-fit: cover;
+    border-radius: 28px;
+    box-shadow: 0 22px 50px var(--sombra-color);
+}
+#mensaje { padding: 20px 0; max-width: 620px; align-self: center; }
+#mensaje p { text-align: left; margin-bottom: 20px; }
+#mensaje .boton { margin-top: 8px; }

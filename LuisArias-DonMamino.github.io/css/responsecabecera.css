@@ -1,0 +1,36 @@
+@media (min-width: 998px) {
+    #contenedor {
+        grid-template:
+            "redes" 50px
+            "menu" 118px
+            "banner" 720px
+            "bienvenida" auto
+            "ofrecemos" auto
+            "accion" auto
+            "teem" auto
+            "pie" auto / 1fr;
+    }
+    .logo { width:135px; height:105px; margin-left:34px; }
+    .menu {
+        position:static;
+        width:auto;
+        height:100%;
+        flex-wrap:nowrap;
+        background:transparent;
+        margin-right:3%;
+        gap:4px;
+    }
+    .checkbtn { display:none; }
+    .menu li { width:auto; border:none; }
+    .menu li a {
+        display:flex;
+        align-items:center;
+        height:100%;
+        padding:0 20px;
+        color:var(--color-oscuro);
+        border-radius:999px;
+        transition:.25s ease;
+    }
+    .menu li a.active,.menu li a:hover { background:var(--color-fondo-suave); color:var(--color-principal); }
+    #dir { width:auto; }
+}

@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap');
+
+:root {
+    --color-principal: #0d6957;
+    --color-secundario: #174a3e;
+    --color-acento: #d4aa63;
+    --color-acento-secundario: #b97838;
+    --color-oscuro: #17342d;
+    --color-claro: #fffaf0;
+    --color-blanco: #ffffff;
+    --color-texto: #3e3b35;
+    --color-texto-claro: #f5ead8;
+    --color-icono: #b9aa90;
+    --color-fondo-suave: #f4ead6;
+    --sombra-color: rgba(33, 48, 42, 0.18);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Nunito', sans-serif;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+body { background-color: var(--color-claro); color: var(--color-texto); }
+p { font-size: 12pt; line-height: 1.75; color: var(--color-texto); }
+h1, h2, h3 { line-height: 1.15; }
+h2 {
+    font-family: 'DM Serif Display', serif;
+    font-weight: 400;
+    font-size: clamp(2rem, 3vw, 3rem);
+    margin: 14px 0 24px;
+    color: var(--color-principal);
+}
+section { padding: 90px 5%; }
+a { cursor: pointer; }
+.boton {
+    display: inline-block;
+    background-color: var(--color-principal);
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 999px;
+    border: 2px solid var(--color-principal);
+    color: var(--color-blanco);
+    font-weight: 800;
+    transition: 0.25s ease;
+    box-shadow: 0 8px 18px var(--sombra-color);
+}
+.boton:hover {
+    background-color: transparent;
+    color: var(--color-principal);
+    transform: translateY(-2px);
+}
+.sobrelinea, .etiqueta {
+    display: inline-block;
+    color: var(--color-acento-secundario);
+    font-size: .78rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+.titulo-seccion { width: 100%; text-align: center; margin-bottom: 35px; }

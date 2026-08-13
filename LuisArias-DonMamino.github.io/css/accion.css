@@ -1,0 +1,18 @@
+#accion {
+    grid-area: accion;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: linear-gradient(rgba(16,45,37,.82),rgba(16,45,37,.82)),url("../img/imagen.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    text-align: center;
+}
+#accion div { max-width: 850px; }
+#accion .etiqueta { color: #f0c57f; }
+#accion h2 { color: var(--color-blanco); margin-bottom: 24px; }
+#accion p { color: #f5eee1; margin-bottom: 30px; font-size: 1.12rem; }
+#accion .boton { background: var(--color-acento); color:var(--color-oscuro); border-color:var(--color-acento); }
+#accion .boton:hover { background:transparent; color:var(--color-blanco); border-color:var(--color-blanco); }
